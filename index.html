@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vibe Code Encryption — Tripathy, Prabakaran, Sanchez, Velacheri (2026)</title>
 <meta name="description" content="Vibe Code Encryption: Adversarial Semantic Misdirection of Codebases Against AI Agent Reconnaissance. Preprint, 2026.">
+<meta property="og:title" content="Vibe Code Encryption (VCE) — Preprint 2026">
+<meta property="og:description" content="Adversarial Semantic Misdirection of Codebases Against AI Agent Reconnaissance.">
+<meta property="og:type" content="article">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { height: 100%; }
@@ -42,6 +45,27 @@
     width: 100%;
     border: none;
   }
+  .fallback {
+    display: none;
+    flex: 1;
+    padding: 40px 24px;
+    text-align: center;
+    line-height: 1.6;
+  }
+  .fallback a.btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 18px;
+    background: #e5a100;
+    color: #1a1a1a;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  @media (max-width: 720px) {
+    .pdf-container { display: none; }
+    .fallback { display: block; }
+  }
 </style>
 </head>
 <body>
@@ -53,5 +77,9 @@
   </div>
 </div>
 <iframe class="pdf-container" src="main.pdf" title="VCE preprint PDF"></iframe>
+<div class="fallback">
+  <p>Inline PDF viewing isn't supported on this device.</p>
+  <a class="btn" href="main.pdf">Open the PDF</a>
+</div>
 </body>
 </html>
